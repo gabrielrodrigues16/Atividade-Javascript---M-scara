@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Javascript - Máscara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="">
+    <div id="grid">
+
+        <div class="borda">
+        <label>Nome</label>
+        <input type="nome" placeholder="Digite o seu nome" id="nome" oninput=mascara_nome() maxlength="30">
+        </div>
+
+    <div class="borda">
+    <label>Endereço</label>
+    <input type="endereco" placeholder="Digite o seu Endereço" id="endereco" oninput=mascara_endereco() maxlength="30">
+</div>
+
+    <div class="borda">
+    <label>CEP</label>
+    <input type="text" id="cep" placeholder="CEP" maxlength="8">
+</div>
+
+    <div class="borda">
+    <label>CPF</label>
+    <input type="text" placeholder="xx.xxx-xxx" id="cpf" oninput=mascara_cpf() maxlength="11">
+</div>
+    <div class="borda">
+    <label>Tel</label>
+    <input type="tel" placeholder="(31)99999-9999" id="telefone" oninput=mascara_telefone() maxlength="14">
+</div>
+    <div class="borda">
+    <label>CNPJ</label>
+    <input type="cnpj" placeholder="XX.XXX.XXX/0001-XX" id="cnpj" oninput=mascara_cnpj() maxlength="15">
+</div>
+    <div class="borda">
+    <label>CODIGO</label>
+    <input type="codigo" placeholder="Escreva o seu código" id="codigo" oninput=mascara_codigo() maxlength="17">
+</div>
+
+    <div class="borda" id="btn">ENVIAR</div>
+</form>
+
+<script src="script.js"></script>
+</body>
+
+</html>
